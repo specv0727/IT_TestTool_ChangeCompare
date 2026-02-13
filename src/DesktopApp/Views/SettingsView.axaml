@@ -1,0 +1,17 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:DesktopApp.ViewModels"
+             x:Class="DesktopApp.Views.SettingsView">
+  <UserControl.DataContext>
+    <vm:SettingsViewModel />
+  </UserControl.DataContext>
+  <StackPanel Margin="12" Spacing="8">
+    <TextBlock Text="License Path" />
+    <TextBox Text="{Binding LicensePath}" />
+    <Button Content="Validate License" Command="{Binding ValidateLicenseCommand}" />
+    <TextBlock Text="Update Source (local path or URL)" />
+    <TextBox Text="{Binding UpdateSource}" />
+    <Button Content="Check for Updates" Command="{Binding CheckForUpdatesCommand}" />
+    <TextBox Text="{Binding Status}" AcceptsReturn="True" Height="220" IsReadOnly="True" />
+  </StackPanel>
+</UserControl>

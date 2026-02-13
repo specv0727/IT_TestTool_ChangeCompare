@@ -1,0 +1,6 @@
+{
+  "baseline": [
+    { "tag": "no-any-any-allow", "weight": 30 },
+    { "tag": "block-unused-ports", "weight": 20 }
+  ]
+}

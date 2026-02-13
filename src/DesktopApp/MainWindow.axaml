@@ -1,0 +1,20 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="DesktopApp.MainWindow"
+        Width="1100" Height="720"
+        Title="RuleSense">
+  <TabControl>
+    <TabItem Header="Analyze">
+      <views:AnalyzeView xmlns:views="clr-namespace:DesktopApp.Views" />
+    </TabItem>
+    <TabItem Header="Repair">
+      <views:RepairView xmlns:views="clr-namespace:DesktopApp.Views" />
+    </TabItem>
+    <TabItem Header="Export">
+      <views:ExportView xmlns:views="clr-namespace:DesktopApp.Views" />
+    </TabItem>
+    <TabItem Header="Settings">
+      <views:SettingsView xmlns:views="clr-namespace:DesktopApp.Views" />
+    </TabItem>
+  </TabControl>
+</Window>

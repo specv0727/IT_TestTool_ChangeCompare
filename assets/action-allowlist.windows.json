@@ -1,0 +1,9 @@
+{
+  "actions": [
+    "gpupdate /force",
+    "ipconfig /flushdns",
+    "netsh winsock reset",
+    "sc stop bits && sc stop wuauserv && sc start bits && sc start wuauserv",
+    "C:\\Windows\\CCM\\ccmrepair.exe"
+  ]
+}

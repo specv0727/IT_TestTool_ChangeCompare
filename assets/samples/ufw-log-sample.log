@@ -1,0 +1,2 @@
+Jan  1 00:00:01 host kernel: [UFW BLOCK] IN=eth0 OUT= MAC= SRC=1.1.1.1 DST=2.2.2.2 LEN=40
+Jan  1 00:00:02 host kernel: [UFW ALLOW] IN=eth0 OUT= MAC= SRC=1.1.1.2 DST=2.2.2.3 LEN=40

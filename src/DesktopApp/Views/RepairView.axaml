@@ -1,0 +1,16 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:DesktopApp.ViewModels"
+             x:Class="DesktopApp.Views.RepairView">
+  <UserControl.DataContext>
+    <vm:RepairViewModel />
+  </UserControl.DataContext>
+  <StackPanel Margin="12" Spacing="8">
+    <TextBlock Text="Available Repair Actions (Preview)" FontWeight="Bold" />
+    <TextBox Text="{Binding Actions}" Height="260" AcceptsReturn="True" IsReadOnly="True" />
+    <TextBlock Text="Type RUN to confirm" />
+    <TextBox Text="{Binding ConfirmationText}" />
+    <Button Content="Run Selected" Command="{Binding RunSelectedCommand}" />
+    <TextBox Text="{Binding Output}" Height="120" AcceptsReturn="True" IsReadOnly="True" />
+  </StackPanel>
+</UserControl>

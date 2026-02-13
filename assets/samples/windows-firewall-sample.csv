@@ -1,0 +1,4 @@
+Name,Direction,Action,Protocol,LocalAddress,RemoteAddress,LocalPort,RemotePort,Enabled
+Allow Any In,In,Allow,Any,Any,Any,Any,Any,True
+Allow App 443,In,Allow,TCP,10.0.0.10,Any,443,Any,True
+Allow App 443 Duplicate,In,Allow,TCP,10.0.0.10,Any,443,Any,True

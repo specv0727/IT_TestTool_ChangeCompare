@@ -1,0 +1,2 @@
+pass in inet proto tcp from any to any port 443
+block in all
