@@ -1,0 +1,19 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:DesktopApp.ViewModels"
+             x:Class="DesktopApp.Views.ExportView">
+  <UserControl.DataContext>
+    <vm:ExportViewModel />
+  </UserControl.DataContext>
+  <StackPanel Margin="12" Spacing="8">
+    <TextBlock Text="Export Path" />
+    <TextBox Text="{Binding ExportPath}" />
+    <TextBlock Text="Content" />
+    <TextBox Text="{Binding Content}" AcceptsReturn="True" Height="360" />
+    <StackPanel Orientation="Horizontal" Spacing="8">
+      <Button Content="Export Markdown" Command="{Binding ExportMarkdownCommand}" />
+      <Button Content="Export HTML" Command="{Binding ExportHtmlCommand}" />
+    </StackPanel>
+    <TextBlock Text="{Binding Result}" />
+  </StackPanel>
+</UserControl>

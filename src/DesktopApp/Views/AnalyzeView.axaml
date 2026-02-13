@@ -1,0 +1,18 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:DesktopApp.ViewModels"
+             x:Class="DesktopApp.Views.AnalyzeView">
+  <UserControl.DataContext>
+    <vm:AnalyzeViewModel />
+  </UserControl.DataContext>
+  <StackPanel Margin="12" Spacing="8">
+    <TextBlock Text="Windows Firewall CSV Path" />
+    <TextBox Text="{Binding InputPath}" />
+    <StackPanel Orientation="Horizontal" Spacing="8">
+      <Button Content="Analyze" Command="{Binding AnalyzeCommand}" />
+      <Button Content="Generate Change Plan" Command="{Binding GenerateChangePlanCommand}" />
+    </StackPanel>
+    <TextBlock Text="{Binding AnalysisSummary}" FontWeight="Bold" />
+    <TextBox Text="{Binding FindingsText}" AcceptsReturn="True" Height="420" />
+  </StackPanel>
+</UserControl>

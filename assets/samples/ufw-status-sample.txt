@@ -1,0 +1,3 @@
+Status: active
+[ 1] 22/tcp                     ALLOW IN    Anywhere
+[ 2] 3389/tcp                   DENY IN     Anywhere

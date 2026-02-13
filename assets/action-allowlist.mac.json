@@ -1,0 +1,6 @@
+{
+  "actions": [
+    "dscacheutil -flushcache",
+    "killall -HUP mDNSResponder"
+  ]
+}

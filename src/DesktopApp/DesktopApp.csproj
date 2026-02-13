@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="11.2.0" />
+    <PackageReference Include="Avalonia.Desktop" Version="11.2.0" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.2.0" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Rules.Core\Rules.Core.csproj" />
+    <ProjectReference Include="..\Rules.Windows\Rules.Windows.csproj" />
+    <ProjectReference Include="..\Reporting\Reporting.csproj" />
+    <ProjectReference Include="..\Licensing\Licensing.csproj" />
+  </ItemGroup>
+</Project>
